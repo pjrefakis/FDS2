@@ -1,4 +1,4 @@
 # FDS2
-Fundamentals of Data Science 2 
+Foundations of Data Science II
 
 My name is PJ and I'm a BSDS major. 
